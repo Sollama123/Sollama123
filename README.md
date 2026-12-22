@@ -2,11 +2,11 @@
 
 I build small, local-first Mac apps.
 
-<a href="https://github.com/macforge">
+<a href="https://github.com/macforgehq">
   <img src="https://img.shields.io/badge/MacForge-open--source%20Mac%20apps-0a84ff?style=for-the-badge&logo=swift&logoColor=white" alt="MacForge — open-source Mac apps">
 </a>
 
-**[MacForge](https://github.com/macforge)** is where my open-source Mac apps live — native Swift, local-first, no accounts, no telemetry.
+**[MacForge](https://github.com/macforgehq)** is where my open-source Mac apps live — native Swift, local-first, no accounts, no telemetry.
 
 | App | What it does |
 | --- | --- |
