@@ -17,7 +17,7 @@ I build small, local-first Mac apps.
 | **[ClearMic](https://github.com/Sollama123/ClearMic)** | Real-time microphone enhancer — removes keyboard clicks, fan and room noise. [Website](https://sollama123.github.io/ClearMic/) |
 | **[FocusLock AI](https://github.com/Sollama123/FocusLockAI)** | A quiet fullscreen study workspace with a private on-device library, Canvas deadlines, a multi-turn AI tutor, and an opt-in Deep Focus exit. [Website](https://sollama123.github.io/) · [Demo](https://sollama123.github.io/demo.html) |
 | **[Keyflux](https://github.com/Sollama123/Keyflux)** | AI-coached typing trainer that takes you past 100 WPM. |
-| **[Zelquen](https://sollama123.github.io/zelquen/)** | Private hold-to-talk dictation for macOS — hold a key, speak, let go, and the words are typed at your cursor. Transcribed on your Mac. |
+| ~~**[Zelquen](https://sollama123.github.io/zelquen/)**~~ | ~~Private hold-to-talk dictation for macOS — hold a key, speak, let go, and the words are typed at your cursor. Transcribed on your Mac.~~ **Closed for now.** |
 
 ### Skills
 
