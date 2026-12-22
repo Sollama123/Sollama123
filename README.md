@@ -3,10 +3,10 @@
 I build small, local-first Mac apps.
 
 <a href="https://macforgehq.github.io">
-  <img src="https://img.shields.io/badge/MacShed-open--source%20Mac%20apps-0a84ff?style=for-the-badge&logo=swift&logoColor=white" alt="MacShed — open-source Mac apps">
+  <img src="https://img.shields.io/badge/MacForge-open--source%20Mac%20apps-0a84ff?style=for-the-badge&logo=swift&logoColor=white" alt="MacForge — open-source Mac apps">
 </a>
 
-**[MacShed](https://macforgehq.github.io)** is where my open-source Mac apps live — native Swift and Rust, local-first, no accounts, no telemetry. The code is on [GitHub](https://github.com/macforgehq).
+**[MacForge](https://macforgehq.github.io)** is where my open-source Mac apps live — native Swift and Rust, local-first, no accounts, no telemetry. The code is on [GitHub](https://github.com/macforgehq).
 
 | App | What it does |
 | --- | --- |
